@@ -1,0 +1,226 @@
+.summary-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.summary-page h1 {
+  color: #000000;
+  margin-bottom: 30px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.summary-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.summary-card h2 {
+  color: #000000;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4ECDC4;
+}
+
+.stat-label {
+  color: #000000;
+  margin-top: 5px;
+}
+
+.page-header {
+  margin-bottom: 25px;
+}
+
+.page-header h1 {
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #000000;
+}
+
+.summary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.summary-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.summary-card h2 {
+  color: #000000;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.overview-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.stat {
+  text-align: center;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4ECDC4;
+}
+
+.stat-label {
+  display: block;
+  color: #000000;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.recent-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.entry-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.entry-emoji {
+  font-size: 1.5rem;
+}
+
+.entry-info {
+  flex: 1;
+}
+
+.entry-title {
+  display: block;
+  font-weight: 600;
+  color: #000000;
+}
+
+.entry-meta {
+  display: block;
+  color: #000000;
+  font-size: 0.85rem;
+  margin-top: 3px;
+}
+
+.entry-preview {
+  display: block;
+  color: #000000;
+  font-size: 0.9rem;
+  margin-top: 3px;
+}
+
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tip-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.tip-icon {
+  font-size: 1.5rem;
+}
+
+.tip-content h4 {
+  color: #000000;
+  margin-bottom: 5px;
+}
+
+.tip-content p {
+  color: #000000;
+  font-size: 0.9rem;
+}
+
+.achievement-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.badge {
+  flex: 1;
+  min-width: 120px;
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+  border-radius: 12px;
+}
+
+.badge-icon {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.badge-title {
+  display: block;
+  font-weight: 600;
+  color: #000000;
+}
+
+.badge-desc {
+  display: block;
+  color: #000000;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.empty-state p {
+  color: #000000;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.empty-state ul {
+  list-style: none;
+  color: #000000;
+}
+
+.empty-state li {
+  margin: 10px 0;
+}

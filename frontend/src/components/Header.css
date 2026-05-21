@@ -1,0 +1,97 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: var(--header-bg);
+  box-shadow: var(--shadow);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.app-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-icon {
+  font-size: 1.8rem;
+}
+
+.app-title h1 {
+  font-size: 1.5rem;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.header-center {
+  flex: 1;
+  text-align: center;
+}
+
+.current-date {
+  color: var(--text-color);
+  opacity: 0.7;
+  font-size: 0.95rem;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.save-all-btn {
+  padding: 8px 16px;
+  background: var(--primary-color);
+  color: #000000;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.save-all-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.theme-btn {
+  padding: 8px 12px;
+  font-size: 1.2rem;
+  background: var(--card-bg);
+  border-radius: 8px;
+}
+
+.theme-btn:hover {
+  background: var(--primary-color);
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-name {
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background-color: #FF6B6B;
+  color: white;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.logout-btn:hover {
+  background-color: #e55a5a;
+}

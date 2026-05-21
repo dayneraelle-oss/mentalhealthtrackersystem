@@ -1,0 +1,76 @@
+.daily-checkin {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.checkin-header {
+  margin-bottom: 30px;
+}
+
+.checkin-header h1 {
+  color: #000000;
+  font-size: 2rem;
+}
+
+.checkin-header p {
+  color: #000000;
+  margin-top: 8px;
+}
+
+.checkin-content {
+  display: grid;
+  gap: 20px;
+}
+
+.section-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.section {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.games-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.games-section h2 {
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.games-section > p {
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.yes-btn, .no-btn {
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.yes-btn {
+  background: #4ECDC4;
+  color: white;
+}
+
+.no-btn {
+  background: #FF6B6B;
+  color: white;
+}

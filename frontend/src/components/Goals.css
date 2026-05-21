@@ -1,0 +1,146 @@
+.goals {
+  padding: 20px;
+}
+
+.goals h2 {
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.goal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.goal-item {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.goals-form {
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #E0E0E0;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #000000;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4ECDC4;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.category-select,
+.deadline-input,
+.reminder-time {
+  padding: 10px;
+  border: 2px solid #E0E0E0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #000000;
+}
+
+.reminder-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.reminder-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #000000;
+  cursor: pointer;
+}
+
+.reminder-toggle input {
+  width: auto;
+}
+
+.submit-btn {
+  padding: 12px 25px;
+  background: #4ECDC4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.submit-btn:hover {
+  background: #3dbdb5;
+}
+
+.submit-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.goal-content h4 {
+  margin: 0 0 8px 0;
+  color: #000000;
+  font-size: 1.1rem;
+}
+
+.goal-meta {
+  display: flex;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.goal-category {
+  background: #4ECDC4;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 15px;
+  font-weight: 500;
+}
+
+.goal-deadline {
+  color: #000000;
+}
+
+.complete-btn,
+.delete-btn {
+  padding: 8px 15px;
+  background: #95E1D3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.delete-btn {
+  background: #FF6B6B;
+}
+
+.empty-message {
+  color: #000000;
+  text-align: center;
+  padding: 30px;
+  font-size: 1.1rem;
+}

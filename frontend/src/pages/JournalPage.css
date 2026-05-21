@@ -1,0 +1,60 @@
+.journal-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.journal-page h1 {
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.journal-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.journal-form input, .journal-form textarea, .journal-form select {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+}
+
+.journal-form textarea {
+  min-height: 200px;
+  resize: vertical;
+}
+
+.category-select {
+  margin-bottom: 15px;
+}
+
+.journal-submit {
+  padding: 14px 30px;
+  background-color: #4ECDC4;
+  color: black;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.journal-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.entry-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.entry-content {
+  margin: 15px 0;
+  line-height: 1.7;
+  color: #444;
+}

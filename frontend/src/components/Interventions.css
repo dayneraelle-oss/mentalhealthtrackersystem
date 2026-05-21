@@ -1,0 +1,21 @@
+.interventions {
+  padding: 20px;
+}
+
+.interventions h2 {
+  margin-bottom: 20px;
+  color: #2C3E50;
+}
+
+.intervention-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.intervention-item {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}

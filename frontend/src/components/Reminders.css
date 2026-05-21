@@ -1,0 +1,179 @@
+.reminders-section {
+  padding: 20px;
+}
+
+.reminders-section h2 {
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.reminder-form {
+  margin-bottom: 25px;
+}
+
+.reminder-form .reminder-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.reminder-form .reminder-input:focus {
+  outline: none;
+  border-color: #4ECDC4;
+  box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.15);
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.time-input, .frequency-select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.add-btn {
+  padding: 10px 20px;
+  background: #4ECDC4;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.add-btn:hover {
+  background: #3dbdb5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(78, 205, 196, 0.3);
+}
+
+.add-btn:active {
+  transform: translateY(0);
+}
+
+.reminders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reminder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.reminder-item.inactive {
+  opacity: 0.6;
+}
+
+.reminder-item.inactive .reminder-title {
+  text-decoration: line-through;
+}
+
+.reminder-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-label input {
+  width: 18px;
+  height: 18px;
+}
+
+.reminder-title {
+  font-weight: 600;
+  color: #000000;
+}
+
+.reminder-time {
+  font-size: 0.9rem;
+  color: #000000;
+  margin-left: 28px;
+}
+
+.reminder-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn, .delete-btn {
+  padding: 8px 12px;
+  background: #f0f0f0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.delete-btn {
+  background: #FFE66D;
+}
+
+.edit-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.edit-input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.edit-row {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-row input, .edit-row select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.save-btn {
+  padding: 8px 15px;
+  background: #4ECDC4;
+  color: white;
+  border-radius: 6px;
+}
+
+.cancel-btn {
+  padding: 8px 15px;
+  background: #FF6B6B;
+  color: white;
+  border-radius: 6px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #000000;
+  padding: 20px;
+  font-style: italic;
+}
